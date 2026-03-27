@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* === NEW THEME: Light Blue + Pale Yellow === */
+    --color-primary: #2A86B8;          /* Steel Blue */
+    --color-primary-dark: #1181bd;     /* Deeper Blue */
+    --color-primary-light: #C8E6F5;    /* Pale Blue */
+    --color-secondary: #FFF9C4;        /* Pale Yellow */
+    --color-accent: #F5C842;           /* Warm Yellow */
+    --color-accent-teal: #17A589;      /* Teal Green accent */
+    --color-bg: #F0F8FF;               /* Alice Blue bg */
+    --color-bg-yellow: #FFFDE7;        /* Pale Yellow bg */
+    --color-dark: #0D2B3E;             /* Deep Navy */
+    --color-dark-2: #1A3A55;           /* Medium Navy */
+    --color-text: #1A3A55;             /* Main text */
+    --color-text-muted: #3A6080;       /* Muted text */
+    --color-muted: #7CA0BB;            /* Light muted */
+    --shadow-blue: 0 10px 40px rgba(42, 134, 184, 0.18);
+    --shadow-card: 0 4px 24px rgba(13, 43, 62, 0.10);
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', 'Poppins', sans-serif;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--color-dark);
+  }
+
+  ::selection {
+    background-color: var(--color-primary);
+    color: white;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: var(--color-secondary); }
+  ::-webkit-scrollbar-thumb { background: var(--color-primary); border-radius: 4px; }
+}
+
+/* GSAP will-change hint */
+.gsap-target {
+  will-change: transform, opacity;
+}
+
+/* Subtle section divider */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #C8E6F5, transparent);
+}
